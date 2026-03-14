@@ -1,0 +1,33 @@
+## Visual Studio
+.vs/
+.vs/config/
+.vs/*/
+*.vsidx
+*.vspscc
+*.vssscc
+
+## Build results
+bin/
+obj/
+[Bb]in/
+[Oo]bj/
+
+## User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Files created by Visual Studio
+*.pidb
+*.log
+*.sdf
+*.opensdf
+*.opendb
+*.dbmdl
+
+## .NET Core
+*.log
+*.db
+*.tmp
+*.temp
